@@ -12,31 +12,42 @@ const Column = styled.div`
   margin: 0 auto;
 `;
 
+// The team photo in the middle is horizontal, so everyone fits in it
 const Photos = styled.div`
   display: flex;
+  align-items: center;
   justify-content: center;
-  max-width: 760px;
+  max-width: 860px;
   margin: 0 auto 64px;
 
   img {
-    width: 34%;
+    width: 29%;
     aspect-ratio: 3 / 4;
     object-fit: cover;
     border-radius: 18px;
   }
 
   img:first-child {
-    transform: rotate(-7deg) translateY(14px);
+    transform: rotate(-7deg);
     margin-right: -5%;
   }
 
   img:nth-child(2) {
     z-index: 1;
+    width: 52%;
+    aspect-ratio: 3 / 2;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.18);
   }
 
   img:last-child {
-    transform: rotate(7deg) translateY(14px);
+    transform: rotate(7deg);
     margin-left: -5%;
+  }
+
+  @media (max-width: 600px) {
+    img {
+      border-radius: 12px;
+    }
   }
 `;
 
