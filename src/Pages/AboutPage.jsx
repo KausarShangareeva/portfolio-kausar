@@ -170,7 +170,35 @@ const Step = styled.div`
     max-width: 620px;
     color: var(--muted);
   }
+
+  ul {
+    margin-top: 10px;
+    padding-left: 20px;
+  }
+
+  li + li {
+    margin-top: 4px;
+  }
 `;
+
+function Steps({ steps }) {
+  return steps.map((step) => (
+    <SkillRow key={step.title}>
+      <h3>{step.year}</h3>
+      <Step>
+        <strong>{step.link ? <a href={step.link}>{step.title}</a> : step.title}</strong>
+        <p>{step.text}</p>
+        {step.points && (
+          <ul>
+            {step.points.map((point) => (
+              <li key={point}>{point}</li>
+            ))}
+          </ul>
+        )}
+      </Step>
+    </SkillRow>
+  ));
+}
 
 export default function AboutPage() {
   return (
@@ -210,16 +238,11 @@ export default function AboutPage() {
         </Paper>
       </Desk>
 
+      <H2>Experience</H2>
+      <Steps steps={meData.experience} />
+
       <H2>Education</H2>
-      {meData.education.map((step) => (
-        <SkillRow key={step.title}>
-          <h3>{step.year}</h3>
-          <Step>
-            <strong>{step.link ? <a href={step.link}>{step.title}</a> : step.title}</strong>
-            <p>{step.text}</p>
-          </Step>
-        </SkillRow>
-      ))}
+      <Steps steps={meData.education} />
 
       <H2>Skills</H2>
       {skillsData.skills.map((group) => (

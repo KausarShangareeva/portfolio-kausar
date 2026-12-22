@@ -20,10 +20,7 @@
       ],
       "pointsTitle": "Courses I completed",
       "logo": "/Image/Logos/technigo.webp",
-      "imgSize": [
-        1060,
-        1500
-      ]
+      "imgSize": [1060, 1500]
     },
     {
       "slug": "ai-skills-4-women",
@@ -34,10 +31,7 @@
       "event": "Founderz and Microsoft, May 2026",
       "description": "An AI training program for women from Founderz and Microsoft. My certificate covers the Prompt Engineering module.",
       "logo": "/Image/Logos/microsoft.webp",
-      "imgSize": [
-        1287,
-        911
-      ]
+      "imgSize": [1287, 911]
     },
     {
       "slug": "udemy-html-css",
@@ -47,10 +41,7 @@
       "imgAlt": "Udemy certificate: Build Responsive Real-World Websites with HTML and CSS",
       "event": "Udemy, 16 July 2025",
       "description": "“Build Responsive Real-World Websites with HTML and CSS” by Jonas Schmedtmann: 37.5 hours on building responsive websites.",
-      "tags": [
-        "html",
-        "css"
-      ],
+      "tags": ["html", "css"],
       "button": [
         {
           "name": "verify",
@@ -58,10 +49,7 @@
         }
       ],
       "logo": "/Image/Logos/udemy.webp",
-      "imgSize": [
-        1300,
-        967
-      ]
+      "imgSize": [1300, 967]
     }
   ]
 }

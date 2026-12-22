@@ -364,8 +364,8 @@ const Icon = ({ name }) => (
 
 const posterSrc = (name) => asset(`/Trailers/posters/${name}.webp`);
 
-export default function SpentHoursTrailer({ controls }) {
-  const trailer = useTrailer(steps, STILL);
+export default function SpentHoursTrailer({ controls, active }) {
+  const trailer = useTrailer(steps, STILL, active);
   const { view, picked } = trailer.step;
   const minutes = picked.reduce((sum, i) => sum + titles[i].minutes, BEFORE.minutes);
   const hours = Math.round(minutes / 60);

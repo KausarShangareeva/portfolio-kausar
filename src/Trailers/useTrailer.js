@@ -3,8 +3,9 @@ import { useEffect, useRef, useState } from "react";
 export const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // Plays a list of steps in a loop. It runs only while the trailer is on the screen.
+// On a card, `active` says when it plays (the mouse is over the card). On its own page it has a pause button.
 // People who ask for less motion see the `still` step and no movement.
-export function useTrailer(steps, still) {
+export function useTrailer(steps, still, active) {
   const ref = useRef(null);
   const [index, setIndex] = useState(() => (reducedMotion() ? still : 0));
   const [visible, setVisible] = useState(false);
@@ -16,13 +17,15 @@ export function useTrailer(steps, still) {
     return () => observer.disconnect();
   }, []);
 
+  const running = visible && playing && active !== false;
+
   useEffect(() => {
-    if (!visible || !playing) return;
+    if (!running) return;
     const timer = setTimeout(() => setIndex((now) => (now + 1) % steps.length), steps[index].time);
     return () => clearTimeout(timer);
-  }, [visible, playing, index, steps]);
+  }, [running, index, steps]);
 
-  return { ref, step: steps[index], playing, toggle: () => setPlaying((now) => !now) };
+  return { ref, step: steps[index], playing, active, toggle: () => setPlaying((now) => !now) };
 }
 
 // Counts smoothly from the old number to the new one

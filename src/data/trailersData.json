@@ -4,38 +4,14 @@
     "background": "linear-gradient(150deg, #123c3a, #0b2226 55%, #5a1420)",
     "label": "Kymlinge Station trailer with real gameplay and sound: the night train crashes, you wake up in the closed station, a creature comes closer each time you blink, and you find the exit.",
     "captions": [
-      [
-        0,
-        "Kymlinge Station"
-      ],
-      [
-        2,
-        "The last night train in Stockholm"
-      ],
-      [
-        5,
-        "Then it crashes"
-      ],
-      [
-        7.8,
-        "You wake up in a station that never opened"
-      ],
-      [
-        10.4,
-        "Follow the signs to the exit"
-      ],
-      [
-        14.6,
-        "Look at it, and it stands still"
-      ],
-      [
-        16.4,
-        "Blink, and it comes closer"
-      ],
-      [
-        18.5,
-        "Get out before it finds you"
-      ]
+      [0, "Kymlinge Station"],
+      [2, "The last night train in Stockholm"],
+      [5, "Then it crashes"],
+      [7.8, "You wake up in a station that never opened"],
+      [10.4, "Follow the signs to the exit"],
+      [14.6, "Look at it, and it stands still"],
+      [16.4, "Blink, and it comes closer"],
+      [18.5, "Get out before it finds you"]
     ],
     "sound": true
   },
@@ -44,26 +20,11 @@
     "background": "linear-gradient(150deg, #7c5a4c, #a87d66 50%, #7a2c50)",
     "label": "Memora trailer with sound: Ingrid answers a video call from Daniel, who asks about her breakfast and her wedding day. Her daughter then gets a short report. All data is an example.",
     "captions": [
-      [
-        0.0,
-        "Memora"
-      ],
-      [
-        2.0,
-        "A friendly call, every day"
-      ],
-      [
-        17.0,
-        "It asks about today"
-      ],
-      [
-        25.8,
-        "It brings back happy memories"
-      ],
-      [
-        47.1,
-        "The family sees how she is doing"
-      ]
+      [0.0, "Memora"],
+      [2.0, "A friendly call, every day"],
+      [17.0, "It asks about today"],
+      [25.8, "It brings back happy memories"],
+      [47.1, "The family sees how she is doing"]
     ],
     "sound": true
   },
@@ -72,22 +33,10 @@
     "background": "linear-gradient(150deg, #2f239e, #5a49d8 55%, #8f7bf0)",
     "label": "NextCard trailer: sign in with the demo key, see the overview, filter the employees and open a training course.",
     "captions": [
-      [
-        0.0,
-        "Compliance training for each role"
-      ],
-      [
-        8.2,
-        "See the whole company at once"
-      ],
-      [
-        14.1,
-        "Follow each employee"
-      ],
-      [
-        19.2,
-        "Courses built from the law"
-      ]
+      [0.0, "Compliance training for each role"],
+      [8.2, "See the whole company at once"],
+      [14.1, "Follow each employee"],
+      [19.2, "Courses built from the law"]
     ]
   },
   "clearday": {
@@ -95,26 +44,11 @@
     "background": "linear-gradient(150deg, #1f3f4b, #3f7280 55%, #7aa7a4)",
     "label": "Clearday trailer with sample emails: choose folders, connect four inboxes, see the sorted board and read the daily briefing.",
     "captions": [
-      [
-        0.0,
-        "An AI chief of staff for your email"
-      ],
-      [
-        3.5,
-        "Tell it who you are"
-      ],
-      [
-        6.5,
-        "It suggests your folders"
-      ],
-      [
-        16.2,
-        "Every email in the right folder"
-      ],
-      [
-        20.5,
-        "Your day, in one briefing"
-      ]
+      [0.0, "An AI chief of staff for your email"],
+      [3.5, "Tell it who you are"],
+      [6.5, "It suggests your folders"],
+      [16.2, "Every email in the right folder"],
+      [20.5, "Your day, in one briefing"]
     ]
   },
   "qalamflow": {
@@ -122,18 +56,9 @@
     "background": "linear-gradient(150deg, #063d2e, #0b6a4c 55%, #18a876)",
     "label": "QalamFlow trailer: add four courses to a weekly plan and print it as a PDF.",
     "captions": [
-      [
-        0.0,
-        "Plan your whole week"
-      ],
-      [
-        3.0,
-        "Click a time, choose a course"
-      ],
-      [
-        20.8,
-        "Print it as a PDF"
-      ]
+      [0.0, "Plan your whole week"],
+      [3.0, "Click a time, choose a course"],
+      [20.8, "Print it as a PDF"]
     ]
   },
   "residences": {
@@ -141,26 +66,11 @@
     "background": "linear-gradient(150deg, #3b2f2a, #6d5648 55%, #a78a70)",
     "label": "Residences DIFC trailer: gallery, floor plans, amenities and the dark theme.",
     "captions": [
-      [
-        0.0,
-        "A landing page for a luxury tower"
-      ],
-      [
-        5.2,
-        "Gallery"
-      ],
-      [
-        9.3,
-        "Floor plans in feet or metres"
-      ],
-      [
-        15.0,
-        "Amenities"
-      ],
-      [
-        18.0,
-        "Light and dark theme"
-      ]
+      [0.0, "A landing page for a luxury tower"],
+      [5.2, "Gallery"],
+      [9.3, "Floor plans in feet or metres"],
+      [15.0, "Amenities"],
+      [18.0, "Light and dark theme"]
     ]
   },
   "nexus": {
@@ -168,102 +78,9 @@
     "background": "linear-gradient(150deg, #2a1d5c, #5b3fa8 55%, #b05fb4)",
     "label": "Nexus trailer: a map of friends, choosing interests and seeing who comes to an event.",
     "captions": [
-      [
-        0.0,
-        "Nexus keeps your circle"
-      ],
-      [
-        7.3,
-        "Pick what you are into"
-      ],
-      [
-        12.9,
-        "See who will be there"
-      ]
-    ]
-  },
-  "lost-letters": {
-    "url": "lost-letters.netlify.app",
-    "background": "linear-gradient(150deg, #3d2414, #6e4526 55%, #a8743c)",
-    "label": "Lost Letters trailer: three warm themes, the stories page and printed notebooks for Arabic.",
-    "captions": [
-      [
-        0.0,
-        "Letters and stories, by candlelight"
-      ],
-      [
-        2.5,
-        "Three warm themes"
-      ],
-      [
-        8.6,
-        "Stories, Arabic lessons and notebooks"
-      ],
-      [
-        16.3,
-        "Printed notebooks for Arabic"
-      ]
-    ]
-  },
-  "pet-foster": {
-    "url": "pet-foster.netlify.app",
-    "background": "linear-gradient(150deg, #4b2a8c, #7c4fd0 55%, #c08be0)",
-    "label": "Pet Foster trailer: the dogs that need a home and the adoption form.",
-    "captions": [
-      [
-        0.0,
-        "Give a dog a second chance"
-      ],
-      [
-        4.7,
-        "Meet the dogs"
-      ],
-      [
-        10.6,
-        "An accessible form, step by step"
-      ]
-    ]
-  },
-  "favorite-dessert": {
-    "url": "favorate-dessert.netlify.app",
-    "background": "linear-gradient(150deg, #0b1a86, #2a3fc4 55%, #e0699a)",
-    "label": "Favorite Dessert trailer: filter desserts by cuisine, sort them and search.",
-    "captions": [
-      [
-        0.0,
-        "What dessert would you like?"
-      ],
-      [
-        1.7,
-        "Filter by cuisine"
-      ],
-      [
-        7.3,
-        "Sort by popularity"
-      ],
-      [
-        9.5,
-        "Search"
-      ]
-    ]
-  },
-  "real-estate": {
-    "url": "dian-eng.netlify.app",
-    "background": "linear-gradient(150deg, #17324d, #2f6188 55%, #7fa9c4)",
-    "label": "Real estate trailer: filter homes by city and switch to dark mode.",
-    "captions": [
-      [
-        0.0,
-        "Find a home in Dubai"
-      ],
-      [
-        3.6,
-        "Filter by city"
-      ],
-      [
-        11.8,
-        "Light and dark mode"
-      ]
+      [0.0, "Nexus keeps your circle"],
+      [7.3, "Pick what you are into"],
+      [12.9, "See who will be there"]
     ]
   }
 }

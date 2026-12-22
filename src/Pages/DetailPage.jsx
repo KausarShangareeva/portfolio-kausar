@@ -108,6 +108,28 @@ const Award = styled.p`
   font-weight: 500;
 `;
 
+const MyPart = styled.section`
+  margin-top: 28px;
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+
+  h2 {
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  ul {
+    margin-top: 10px;
+    padding-left: 20px;
+  }
+
+  li + li {
+    margin-top: 6px;
+  }
+`;
+
 const Tags = styled.div`
   margin-top: 40px;
 `;
@@ -234,6 +256,17 @@ export default function DetailPage({ item, base, backLabel }) {
         )}
 
         <p>{item.description}</p>
+
+        {item.myPart && (
+          <MyPart>
+            <h2>What I did</h2>
+            <ul>
+              {item.myPart.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
+          </MyPart>
+        )}
 
         {item.tags?.length > 0 && (
           <Tags>

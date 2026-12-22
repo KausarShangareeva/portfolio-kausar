@@ -158,6 +158,24 @@ const SoundButton = styled.button`
   ${(props) => props.$alone && "padding: 0 10px; font-size: 0; gap: 0;"}
 `;
 
+// On a still card: a play sign says that there is a film
+const PlayCue = styled.span`
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 6;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  padding-left: 4px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.94);
+  color: #111;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.3);
+`;
+
 const Toggle = styled.button`
   position: absolute;
   right: 12px;
@@ -176,7 +194,7 @@ const Toggle = styled.button`
 `;
 
 export default function Stage({ trailer, background, url, label, controls, caption, hasSound, children }) {
-  const { ref, step, playing, toggle, sound, toggleSound } = trailer;
+  const { ref, step, playing, active, toggle, sound, toggleSound } = trailer;
   const cursor = step?.cursor;
 
   return (
@@ -214,7 +232,14 @@ export default function Stage({ trailer, background, url, label, controls, capti
           </Caption>
         )}
       </Canvas>
-      {hasSound && (
+      {!controls && active === false && (
+        <PlayCue aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 14 14" fill="currentColor">
+            <path d="M3 1l9.500 6L3 13z" />
+          </svg>
+        </PlayCue>
+      )}
+      {hasSound && (controls || active !== false) && (
         <SoundButton type="button" $alone={!controls} onClick={toggleSound} aria-label={sound ? "Mute" : "Play sound"}>
           <svg
             width="16"

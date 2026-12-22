@@ -1,3 +1,4 @@
+import { useState } from "react";
 import styled from "styled-components";
 import { asset } from "../assets/asset";
 import { trailers } from "../Trailers";
@@ -112,15 +113,30 @@ const Logo = styled.img`
   border-radius: 11px;
 `;
 
-export default function CardGrid({ items, base, big }) {
+// Without a mouse there is no hover, so there the trailers play while they are on the screen
+const noHover = window.matchMedia("(hover: none)").matches;
+
+// The trailer under the mouse plays. The first one plays from the start (`demo`), to show that the cards are films.
+export default function CardGrid({ items, base, big, demo }) {
+  const [active, setActive] = useState(demo ? items[0].slug : null);
+
   return (
     <Grid $big={big}>
       {items.map((item) => {
         const Trailer = trailers[item.trailer];
         return (
-          <Card key={item.slug}>
+          <Card
+            key={item.slug}
+            onPointerEnter={() => setActive(item.slug)}
+            onPointerLeave={() => setActive(null)}
+            onFocus={() => setActive(item.slug)}
+          >
             <div className="cover">
-              {Trailer ? <Trailer /> : <img className="photo" src={asset(item.imgSrc)} alt={item.imgAlt} />}
+              {Trailer ? (
+                <Trailer active={noHover || active === item.slug} />
+              ) : (
+                <img className="photo" src={asset(item.imgSrc)} alt={item.imgAlt} />
+              )}
               {item.badge && !item.organizerLogo && <Badge>{item.badge}</Badge>}
             </div>
             <Info>

@@ -1,7 +1,7 @@
 {
   "name": "Kausar",
   "fullname": "Kausar Shangareeva",
-  "proffession": "JavaScript Frontend Developer with a Background in Freelance Web Design",
+  "proffession": "Designer who codes. Looking for a junior Design Engineer or UX Engineer role.",
   "contacts": {
     "mail": "kausyarsh@gmail.com",
     "whatsapp": "+46 72 022 46 62",
@@ -40,7 +40,7 @@
     {
       "title": "From design to code",
       "points": [
-        "In April 2026 I completed [green:#Technigo|#/certificates/technigo], a 32-week JavaScript bootcamp with a 6-week internship.",
+        "In 2026 I finished a frontend internship at Swedish Nordic Design AB and completed [green:#Technigo|#/certificates/technigo], a 32-week JavaScript bootcamp.",
         "I work with [orange:#JavaScript], [blue:#TypeScript], [blue:#React] and [green:#NodeJS].",
         "I keep learning through online courses in web development and [purple:#AI|#/certificates/ai-skills-4-women]."
       ]
@@ -62,29 +62,13 @@
     }
   ],
   "facts": [
-    [
-      "Name",
-      "Kausar Shangareeva"
-    ],
-    [
-      "Role",
-      "Frontend developer and web designer"
-    ],
-    [
-      "Lives in",
-      "Stockholm, Sweden"
-    ],
-    [
-      "Design",
-      "6 years, freelance"
-    ]
+    ["Name", "Kausar Shangareeva"],
+    ["Looking for", "Junior Design Engineer or UX Engineer role"],
+    ["Role", "Frontend developer and web designer"],
+    ["Lives in", "Stockholm, Sweden"],
+    ["Design", "6 years, freelance"]
   ],
   "education": [
-    {
-      "year": "2026",
-      "title": "LIA internship",
-      "text": "Six weeks of work practice at a company, as part of the Technigo bootcamp."
-    },
     {
       "year": "2025 – 2026",
       "title": "Technigo, JavaScript Development",
@@ -95,6 +79,29 @@
       "year": "2016",
       "title": "School",
       "text": "Finished secondary school."
+    }
+  ],
+  "experience": [
+    {
+      "year": "Mar – Apr 2026",
+      "title": "Frontend Developer Intern (LIA), Swedish Nordic Design AB",
+      "text": "A 6-week remote internship in Stockholm County.",
+      "points": [
+        "Turned Figma designs into React components and improved the user interface",
+        "Added 3D visual elements to the product",
+        "Wrote the documentation for the frontend work",
+        "Turned ideas into working prototypes"
+      ]
+    },
+    {
+      "year": "2025 – now",
+      "title": "Frontend Developer, freelance",
+      "text": "Real estate websites and landing pages: responsive, fast and tested in different browsers."
+    },
+    {
+      "year": "2018 – 2024",
+      "title": "Web Designer, freelance",
+      "text": "Six years of websites and digital products in Figma, from the client’s first idea to the finished design."
     }
   ]
 }

@@ -18,14 +18,14 @@ const GroupTitle = styled.h2`
 export default function CollectionPage({ title, text, items, base }) {
   const winners = items.filter((item) => item.award);
 
-  let content = <CardGrid items={items} base={base} />;
+  let content = <CardGrid items={items} base={base} big demo />;
   if (base === "certificates") content = <FrameGallery items={items} base={base} />;
   else if (base === "events") content = <EventBadges items={items} base={base} />;
   else if (winners.length > 0) {
     content = (
       <>
         <GroupTitle>Winning projects</GroupTitle>
-        <CardGrid items={winners} base={base} big />
+        <CardGrid items={winners} base={base} big demo />
         <GroupTitle>More hackathons</GroupTitle>
         <CardGrid items={items.filter((item) => !item.award)} base={base} big />
       </>

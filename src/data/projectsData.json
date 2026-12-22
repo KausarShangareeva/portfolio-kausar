@@ -8,13 +8,7 @@
       "imgSrc": "/Image/ImgProjects/qalamflow.webp",
       "imgAlt": "QalamFlow, a weekly study planner",
       "description": "A study planner where students build a weekly schedule and print it or save it as a PDF. It grew out of PlanFlow, my final project at Technigo, and now runs on its own domain in English and Russian.",
-      "tags": [
-        "reactjs",
-        "typescript",
-        "nodejs",
-        "Express",
-        "MongoDB"
-      ],
+      "tags": ["reactjs", "typescript", "nodejs", "Express", "MongoDB"],
       "button": [
         {
           "name": "website",
@@ -26,34 +20,30 @@
         }
       ],
       "logo": "/Image/Logos/qalamflow.webp",
-      "trailer": "qalamflow"
+      "trailer": "qalamflow",
+      "myPart": ["Designed and built the whole app by myself: design, frontend, backend and database"]
     },
     {
-      "slug": "spenthours",
-      "title": "SpentHours",
-      "short": "See the true cost of your screen time",
-      "badge": "Own idea",
-      "imgSrc": "/Image/ImgProjects/spenthours.webp",
-      "imgAlt": "SpentHours start page: See the true cost of your screen time",
-      "description": "Mark the movies and shows you have watched, and SpentHours turns those hours into something you can picture, such as books you could have read or skills you could have learned. There is no account and no tracking: everything stays in your browser.",
-      "tags": [
-        "reactjs",
-        "typescript",
-        "vite",
-        "TMDB API"
-      ],
+      "slug": "nexus",
+      "title": "Nexus",
+      "short": "A map of the people you actually meet",
+      "badge": "Prototype",
+      "imgSrc": "/Image/ImgProjects/nexus.webp",
+      "imgAlt": "Nexus start page: LinkedIn keeps your contacts, Nexus keeps your circle",
+      "description": "Nexus turns your contacts into a living map. People sit in circles by where you met them, such as hackathons, meetups or university, and a face slowly fades when you have not met for a long time. It can also suggest who to bring to an event and show the shortest way to someone you want to reach.",
+      "tags": ["Lovable", "UX Design", "Product Idea"],
       "button": [
         {
           "name": "website",
-          "link": "https://spenthours.lovable.app/"
-        },
-        {
-          "name": "viewcode",
-          "link": "https://github.com/KausarShangareeva/spenthours"
+          "link": "https://nexus-friend-map.lovable.app/"
         }
       ],
-      "logo": "/Image/Logos/spenthours.webp",
-      "trailer": "spenthours"
+      "logo": "/Image/Logos/nexus.webp",
+      "trailer": "nexus",
+      "myPart": [
+        "Came up with the idea and the way the map works",
+        "Designed the whole product and built the prototype in Lovable"
+      ]
     },
     {
       "slug": "residences-difc",
@@ -63,12 +53,7 @@
       "imgSrc": "/Image/ImgProjects/residences-difc.webp",
       "imgAlt": "The Residences DIFC landing page",
       "description": "A real estate landing page built to turn visitors into leads. Requests from the contact form are saved in a database and sent to the sales team on Telegram.",
-      "tags": [
-        "reactjs",
-        "vite",
-        "nodejs",
-        "PostgreSQL"
-      ],
+      "tags": ["reactjs", "vite", "nodejs", "PostgreSQL"],
       "button": [
         {
           "name": "website",
@@ -80,128 +65,37 @@
         }
       ],
       "logo": "/Image/Logos/residences-difc.webp",
-      "trailer": "residences"
+      "trailer": "residences",
+      "myPart": [
+        "Designed and built the page by myself, from the design to the contact form",
+        "Connected the form to a database and to Telegram for the sales team"
+      ]
     },
     {
-      "slug": "nexus",
-      "title": "Nexus",
-      "short": "A map of the people you actually meet",
-      "badge": "Prototype",
-      "imgSrc": "/Image/ImgProjects/nexus.webp",
-      "imgAlt": "Nexus start page: LinkedIn keeps your contacts, Nexus keeps your circle",
-      "description": "Nexus turns your contacts into a living map. People sit in circles by where you met them, such as hackathons, meetups or university, and a face slowly fades when you have not met for a long time. It can also suggest who to bring to an event and show the shortest way to someone you want to reach.",
-      "tags": [
-        "Lovable",
-        "UX Design",
-        "Product Idea"
-      ],
+      "slug": "spenthours",
+      "title": "SpentHours",
+      "short": "See the true cost of your screen time",
+      "badge": "Own idea",
+      "imgSrc": "/Image/ImgProjects/spenthours.webp",
+      "imgAlt": "SpentHours start page: See the true cost of your screen time",
+      "description": "Mark the movies and shows you have watched, and SpentHours turns those hours into something you can picture, such as books you could have read or skills you could have learned. There is no account and no tracking: everything stays in your browser.",
+      "tags": ["reactjs", "typescript", "vite", "TMDB API"],
       "button": [
         {
           "name": "website",
-          "link": "https://nexus-friend-map.lovable.app/"
-        }
-      ],
-      "logo": "/Image/Logos/nexus.webp",
-      "trailer": "nexus"
-    },
-    {
-      "slug": "lost-letters",
-      "title": "Lost Letters",
-      "short": "A warm, candle-lit place for letters and stories",
-      "imgSrc": "/Image/ImgProjects/lost-letters.webp",
-      "imgAlt": "Lost Letters start page with golden hand lettering",
-      "description": "A Russian-language site that collects letters and personal stories, with a searchable Arabic–Russian dictionary. I designed it to feel like a quiet room, with hand lettering and small animated details.",
-      "tags": [
-        "reactjs",
-        "vite",
-        "nodejs",
-        "Styled Components"
-      ],
-      "button": [
-        {
-          "name": "website",
-          "link": "https://lost-letters.netlify.app/"
-        }
-      ],
-      "logo": "/Image/Logos/lost-letters.webp",
-      "trailer": "lost-letters"
-    },
-    {
-      "slug": "pet-foster",
-      "title": "Pet Foster",
-      "short": "Accessible website for adopting dogs",
-      "imgSrc": "/Image/ImgProjects/pet-foster.webp",
-      "imgAlt": "Screenshot of the Pet Foster website",
-      "description": "An accessibility-focused website for exploring adoptable dogs. Designed with UX and Web Accessibility in mind, the site includes keyboard navigation, ARIA roles, accessible forms, and proper color contrast to ensure a friendly experience for all users. Built with HTML, CSS, JavaScript, and responsive layout.",
-      "tags": [
-        "figma",
-        "git",
-        "javascript",
-        "typescript"
-      ],
-      "button": [
-        {
-          "name": "website",
-          "link": "https://pet-foster.netlify.app/cards.html"
+          "link": "https://spenthours.lovable.app/"
         },
         {
           "name": "viewcode",
-          "link": "https://github.com/KausarShangareeva/js-project-accessibility"
+          "link": "https://github.com/KausarShangareeva/spenthours"
         }
       ],
-      "badge": "Team project",
-      "logo": "/Image/Logos/pet-foster.webp",
-      "trailer": "pet-foster"
-    },
-    {
-      "slug": "favorite-dessert",
-      "title": "Favorite Dessert",
-      "short": "Search, filter and save dessert recipes",
-      "imgSrc": "/Image/ImgProjects/favorite-dessert.webp",
-      "imgAlt": "Screenshot of the Favorite Dessert app",
-      "description": "A dessert recipe application where users can search, filter, and sort recipes by cuisine (Italy, Asia, Middle East) or popularity. Users can like their favorite desserts and view them later in the Favorites section. Built with HTML, CSS, JavaScript, and integrated with a dessert recipe API. Fully responsive and user-friendly.",
-      "tags": [
-        "html",
-        "sass",
-        "javascript"
-      ],
-      "button": [
-        {
-          "name": "website",
-          "link": "https://favorate-dessert.netlify.app/"
-        },
-        {
-          "name": "viewcode",
-          "link": "https://github.com/KausarShangareeva/js-project-recipe-library"
-        }
-      ],
-      "logo": "/Image/Logos/favorite-dessert.webp",
-      "trailer": "favorite-dessert"
-    },
-    {
-      "slug": "real-estate",
-      "title": "Real Estate",
-      "short": "Find and filter properties across Dubai",
-      "imgSrc": "/Image/ImgProjects/real-estate.webp",
-      "imgAlt": "Screenshot of the Real Estate web app",
-      "description": "A modern real estate web app that lets users explore and filter properties across Dubai. Built with HTML, CSS, and JavaScript, it features a responsive design, interactive UI elements, and clean property cards to help users easily navigate the market. Welcome to Dian Real Estate — a simple and stylish way to discover Dubai properties.",
-      "tags": [
-        "html",
-        "sass",
-        "javascript"
-      ],
-      "button": [
-        {
-          "name": "website",
-          "link": "https://dian-eng.netlify.app/"
-        },
-        {
-          "name": "viewcode",
-          "link": "https://github.com/KausarShangareeva/js-project-business-site"
-        }
-      ],
-      "logo": "/Image/Logos/real-estate.webp",
-      "trailer": "real-estate"
+      "logo": "/Image/Logos/spenthours.webp",
+      "trailer": "spenthours",
+      "myPart": [
+        "Came up with the idea: show screen time as books and skills",
+        "Designed the look and shaped the app with AI tools"
+      ]
     }
   ]
 }
