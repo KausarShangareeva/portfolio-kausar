@@ -140,7 +140,7 @@ const More = styled.div`
   gap: 32px;
   margin-top: 48px;
   padding-top: 40px;
-  border-top: 1px dashed #c4c4c4;
+  border-top: 1px dashed var(--line);
 
   strong {
     display: block;

@@ -4,7 +4,6 @@ import WhatsAppIcon from "../assets/Icon/Contact/WhatsApp.svg?react";
 import LinkedInIcon from "../assets/Icon/Contact/LinkedIn.svg?react";
 import GitHubIcon from "../assets/Icon/Contact/GitHub.svg?react";
 import BehanceIcon from "../assets/Icon/Contact/Behance.svg?react";
-import StackOverflowIcon from "../assets/Icon/Contact/StackOverflow.svg?react";
 
 const { mail, whatsapp, whatsappLink } = meData.contacts;
 
@@ -28,16 +27,9 @@ export const contacts = [
   {
     name: "Behance",
     text: "See my designs",
-    link: "https://www.behance.net/kausyarshangar",
+    link: "https://www.behance.net/kausar_design",
     icon: BehanceIcon,
     color: "#0057ff",
-  },
-  {
-    name: "Stack Overflow",
-    text: "See my profile",
-    link: "https://stackoverflow.com/users/31966777/kausar-shangareev",
-    icon: StackOverflowIcon,
-    color: "#d9661a",
   },
 ];
 

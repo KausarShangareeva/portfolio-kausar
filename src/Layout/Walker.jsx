@@ -1,24 +1,35 @@
 import { useEffect, useRef } from "react";
 import styled from "styled-components";
 import { asset } from "../assets/asset";
+import { useMode } from "../mode";
 import { reducedMotion } from "../Trailers/useTrailer";
 
-// About three minutes in the life of a programmer, then it starts again.
+// Each mode has its own clips and its own story, which then starts again.
 // Every clip begins in the pose in which the clip before it ends.
-const scene = [
-  ["walk", 5],
-  ["floor-in", 1],
-  ["floor-loop", 2],
-  ["floor-out", 1],
-  ["walk", 5],
-  ["stand", 1],
-  ["walk", 5],
-  ["pouf", 1],
-  ["walk", 5],
-  ["sip", 1],
-  ["walk", 5],
-  ["stand", 1],
-].flatMap(([name, times]) => Array(times).fill(name));
+const stories = {
+  // By day: about three minutes in the life of a programmer
+  day: [
+    ["walk", 5],
+    ["floor-in", 1],
+    ["floor-loop", 2],
+    ["floor-out", 1],
+    ["walk", 5],
+    ["stand", 1],
+    ["walk", 5],
+    ["pouf", 1],
+    ["walk", 5],
+    ["sip", 1],
+    ["walk", 5],
+    ["stand", 1],
+  ],
+  // By night: the hacker
+  hack: [
+    ["hack-walk", 4],
+    ["hack-floor", 1],
+    ["hack-walk", 4],
+    ["hack-stand", 1],
+  ],
+};
 
 const file = (name) => asset(`/Image/ImgHero/scene/${name}.mp4`);
 
@@ -34,8 +45,8 @@ const Room = styled.figure`
     height: min(100cqh, 330px);
     aspect-ratio: 2 / 3;
     margin: max(0px, (100cqh - 330px) / 2) auto 0;
-    /* the white video background melts into the page */
-    mix-blend-mode: multiply;
+    /* the white video background melts into the page, and so does the black one at night */
+    mix-blend-mode: ${(props) => (props.$mode === "hack" ? "screen" : "multiply")};
   }
 
   video {
@@ -43,8 +54,8 @@ const Room = styled.figure`
     inset: 0;
     width: 100%;
     height: 100%;
-    background: #fff;
-    filter: brightness(1.025);
+    background: ${(props) => (props.$mode === "hack" ? "#000" : "#fff")};
+    filter: ${(props) => (props.$mode === "hack" ? "none" : "brightness(1.025)")};
     transition: opacity 0.12s linear;
   }
 
@@ -60,11 +71,12 @@ const Room = styled.figure`
 `;
 
 // Two videos take turns: while one plays, the other one loads the next clip, so there is no gap
-export default function Walker() {
+function Scene({ mode }) {
   const first = useRef(null);
   const second = useRef(null);
 
   useEffect(() => {
+    const scene = stories[mode].flatMap(([name, times]) => Array(times).fill(name));
     if (reducedMotion()) return;
     let [now, next] = [first.current, second.current];
     let index = 0;
@@ -119,19 +131,24 @@ export default function Walker() {
         video.pause();
       });
     };
-  }, []);
+  }, [mode]);
 
   return (
     <Room
+      $mode={mode}
       role="img"
-      aria-label="3D character of Kausar: she walks with a coffee, sits down with her laptop, programs and walks on"
+      aria-label={
+        mode === "hack"
+          ? "3D character of Kausar as a night hacker, in black with dark glasses"
+          : "3D character of Kausar: she walks with a coffee, sits down with her laptop, programs and walks on"
+      }
     >
       <div>
         <video ref={second} muted playsInline preload="auto" aria-hidden="true" />
         <video
           ref={first}
-          src={file("walk")}
-          poster={asset("/Image/ImgHero/scene/walk.webp")}
+          src={file(stories[mode][0][0])}
+          poster={asset(`/Image/ImgHero/scene/${stories[mode][0][0]}.webp`)}
           muted
           playsInline
           preload="auto"
@@ -140,4 +157,9 @@ export default function Walker() {
       </div>
     </Room>
   );
+}
+
+export default function Walker() {
+  const mode = useMode();
+  return <Scene key={mode} mode={mode} />;
 }

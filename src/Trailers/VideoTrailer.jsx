@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import styled from "styled-components";
 import { asset } from "../assets/asset";
 import Stage from "./Stage";
@@ -12,13 +12,22 @@ const Video = styled.video`
   background: #000;
 `;
 
+// The picture on a still card. It lies over the video, which waits below with its first moving picture.
+const Poster = styled.img`
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  height: 53.7em;
+  object-fit: cover;
+`;
+
 // The same controls as useTrailer, but the video keeps the time
-function useVideo(active) {
+function useVideo(active, start) {
   const ref = useRef(null);
   const video = useRef(null);
   const [visible, setVisible] = useState(false);
   const [playing, setPlaying] = useState(() => !reducedMotion());
-  const [time, setTime] = useState(0);
+  const [time, setTime] = useState(start);
   const [sound, setSound] = useState(false);
 
   useEffect(() => {
@@ -27,6 +36,11 @@ function useVideo(active) {
     return () => observer.disconnect();
   }, []);
 
+  const rewind = useCallback(() => {
+    video.current.currentTime = start;
+    setTime(start);
+  }, [start]);
+
   const running = visible && playing && active !== false;
 
   useEffect(() => {
@@ -34,30 +48,41 @@ function useVideo(active) {
     else video.current.pause();
   }, [running]);
 
-  // When the mouse leaves the card, the first picture comes back and the sound stops
+  // When the mouse leaves the card, the film goes back to its first moving picture, ready to start at once
   useEffect(() => {
     if (active !== false) return;
     setSound(false);
-    setTime(0);
-    video.current.load();
-  }, [active]);
+    rewind();
+  }, [active, rewind]);
 
   // Browsers only start videos without sound, so the visitor turns it on. The film then starts again.
   const toggleSound = () => {
     if (!sound) {
-      video.current.currentTime = 0;
+      rewind();
       setPlaying(true);
     }
     setSound(!sound);
   };
 
-  return { ref, video, time, setTime, playing, active, toggle: () => setPlaying((now) => !now), sound, toggleSound };
+  return {
+    ref,
+    video,
+    time,
+    setTime,
+    rewind,
+    playing,
+    active,
+   
+    toggle: () => setPlaying((now) => !now),
+    sound,
+    toggleSound,
+  };
 }
 
 // A film of the real site or game. The data is in src/data/trailersData.json,
 // and each caption starts at a second in the video.
 export default function VideoTrailer({ name, film, controls, active }) {
-  const trailer = useVideo(active);
+  const trailer = useVideo(active, film.start);
   const caption = film.captions.findLast(([start]) => trailer.time >= start)[1];
 
   return (
@@ -73,13 +98,14 @@ export default function VideoTrailer({ name, film, controls, active }) {
       <Video
         ref={trailer.video}
         src={asset(`/Trailers/${name}.mp4`)}
-        poster={asset(`/Trailers/${name}.webp`)}
         muted={!trailer.sound}
         loop
         playsInline
-        preload="none"
+        preload="auto"
+        onLoadedMetadata={trailer.rewind}
         onTimeUpdate={(event) => trailer.setTime(event.currentTarget.currentTime)}
       />
+      {active === false && <Poster src={asset(`/Trailers/${name}.webp`)} alt="" />}
     </Stage>
   );
 }

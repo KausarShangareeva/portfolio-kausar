@@ -5,18 +5,17 @@ import { asset } from "../assets/asset";
 import Stage from "./Stage";
 import { useCount, useTrailer } from "./useTrailer";
 
-// Real posters of classic films from the 1920s. They are in the public domain,
-// from Wikimedia Commons: see public/Trailers/posters/SOURCES.md
+// Invented films: real posters belong to the studios. See public/Trailers/posters/SOURCES.md
 const titles = [
-  { name: "The Lost World", info: "1925 · 1h 46m", minutes: 106, poster: "lost" },
-  { name: "The Kid", info: "1921", poster: "kid" },
-  { name: "Safety Last!", info: "1923 · 1h 13m", minutes: 73, poster: "safety" },
-  { name: "The General", info: "1926", poster: "general" },
-  { name: "The Gold Rush", info: "1925 · 1h 35m", minutes: 95, poster: "gold" },
+  { name: "Cloud Whale", info: "2026 · 1h 46m", minutes: 106, poster: "whale" },
+  { name: "Midnight Lap", info: "2025", poster: "lap" },
+  { name: "Bakery Run", info: "2026 · 1h 13m", minutes: 73, poster: "bakery" },
+  { name: "Red Orbit", info: "2024", poster: "orbit" },
+  { name: "Lantern Road", info: "2025 · 1h 35m", minutes: 95, poster: "lantern" },
 ];
 
 // The second row is only partly visible, so it has no names
-const more = ["phantom", "freshman", "sherlock", "gowest", "kid"];
+const more = ["thunder", "tide", "lantern", "whale", "lap"];
 
 // The trailer starts in the middle of a long list
 const BEFORE = { titles: 43, minutes: 107.5 * 60 };

@@ -20,6 +20,25 @@ const Intro = styled.div`
     text-wrap: pretty;
   }
 
+  /* Hack mode: a cursor blinks after the title */
+  :root[data-mode="hack"] & h1::after {
+    content: "_";
+    color: var(--button);
+    animation: blink 1.1s steps(1) infinite;
+  }
+
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :root[data-mode="hack"] & h1::after {
+      animation: none;
+    }
+  }
+
   @media (max-width: 600px) {
     margin-bottom: 36px;
   }

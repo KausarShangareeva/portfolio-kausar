@@ -3,6 +3,7 @@ import meData from "../data/aboutMe.json";
 import { asset } from "../assets/asset";
 import DownloadIcon from "../assets/Icon/Contact/Download.svg?react";
 import ContactMenu from "./ContactMenu";
+import ModeButton from "./ModeButton";
 
 const Bar = styled.header`
   position: sticky;
@@ -14,7 +15,7 @@ const Bar = styled.header`
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  background: rgba(247, 247, 247, 0.92);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 
@@ -49,6 +50,10 @@ const Actions = styled.div`
   display: flex;
   align-items: center;
   gap: 10px;
+
+  @media (max-width: 480px) {
+    gap: 6px;
+  }
 `;
 
 const DownloadCv = styled.a`
@@ -58,14 +63,14 @@ const DownloadCv = styled.a`
   padding: 8px 14px;
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: #fff;
+  background: var(--surface);
   font-size: 15px;
   font-weight: 500;
   white-space: nowrap;
   transition: border-color 0.2s ease;
 
   &:hover {
-    border-color: #999;
+    border-color: var(--hover-line);
   }
 
   /* Phones have little space, so only the icon is shown */
@@ -95,6 +100,7 @@ export default function Header() {
           <span>Download CV</span>
         </DownloadCv>
         <ContactMenu />
+        <ModeButton />
       </Actions>
     </Bar>
   );

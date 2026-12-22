@@ -63,7 +63,7 @@ const Item = styled.a`
   }
 
   &:hover {
-    background: #eeeeee;
+    background: var(--soft);
   }
 
   &[aria-current="page"] {

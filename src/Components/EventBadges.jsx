@@ -88,7 +88,7 @@ const Face = styled.div`
   padding: 34px 20px 20px;
   border: 1px solid var(--line);
   border-radius: 18px;
-  background: #fff;
+  background: var(--surface);
   box-shadow: 0 18px 36px rgba(0, 0, 0, 0.14);
   backface-visibility: hidden;
 
@@ -193,7 +193,7 @@ const Actions = styled.div`
     padding: 8px 14px;
     border: 1px solid var(--line);
     border-radius: 12px;
-    background: #fff;
+    background: var(--surface);
     color: var(--text);
     font: inherit;
     font-size: 14px;
@@ -203,7 +203,7 @@ const Actions = styled.div`
 
   a:hover,
   button:hover {
-    border-color: #111;
+    border-color: var(--hover-line);
   }
 `;
 

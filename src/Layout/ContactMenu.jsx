@@ -15,8 +15,8 @@ const Trigger = styled.button`
   padding: 9px 12px 9px 16px;
   border: 0;
   border-radius: 10px;
-  background: #111;
-  color: #fff;
+  background: var(--button);
+  color: var(--button-text);
   font: inherit;
   font-size: 15px;
   font-weight: 500;
@@ -24,7 +24,7 @@ const Trigger = styled.button`
   cursor: pointer;
 
   &:hover {
-    background: #333;
+    background: var(--button-hover);
   }
 
   svg {
@@ -72,9 +72,9 @@ const Panel = styled.div`
     overflow-y: auto;
     padding: 16px;
     list-style: none;
-    border: 6px solid #fff;
+    border: 6px solid var(--surface);
     border-radius: 20px;
-    background: #f4f4f4;
+    background: var(--soft);
     box-shadow:
       0 0 0 1px var(--line),
       0 16px 40px rgba(0, 0, 0, 0.14);
@@ -94,7 +94,7 @@ const Item = styled.a`
 
   &:hover,
   &:focus-visible {
-    background: #fff;
+    background: var(--surface);
   }
 
   strong {

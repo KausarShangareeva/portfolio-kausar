@@ -17,6 +17,11 @@ export function useTrailer(steps, still, active) {
     return () => observer.disconnect();
   }, []);
 
+  // The first step is a still picture, so a card starts with the second one
+  useEffect(() => {
+    if (active !== undefined) setIndex(active && !reducedMotion() ? 1 : 0);
+  }, [active]);
+
   const running = visible && playing && active !== false;
 
   useEffect(() => {

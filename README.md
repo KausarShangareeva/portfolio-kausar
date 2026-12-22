@@ -4,7 +4,7 @@
 
 # 👩🏻‍💻 Kausar Shangareeva, portfolio
 
-### _Designer who codes, in Stockholm_
+### _Full-stack developer with a design background, in Stockholm_
 
 <br />
 

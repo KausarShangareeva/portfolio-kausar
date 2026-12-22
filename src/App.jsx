@@ -49,7 +49,7 @@ const MobileFooter = styled.footer`
 const collections = {
   projects: {
     title: "I design and build websites and apps",
-    text: "I’m Kausar, a designer who codes, in Stockholm. I’m looking for a junior Design Engineer or UX Engineer role.",
+    text: "I’m Kausar, a full-stack developer with a design background, in Stockholm. I’m looking for a job as a Full-stack Developer, Frontend Engineer or UX Engineer.",
     items: projectsData.projects,
     backLabel: "All projects",
   },

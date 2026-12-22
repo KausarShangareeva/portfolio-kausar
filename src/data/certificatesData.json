@@ -20,7 +20,10 @@
       ],
       "pointsTitle": "Courses I completed",
       "logo": "/Image/Logos/technigo.webp",
-      "imgSize": [1060, 1500]
+      "imgSize": [
+        1060,
+        1500
+      ]
     },
     {
       "slug": "ai-skills-4-women",
@@ -31,7 +34,10 @@
       "event": "Founderz and Microsoft, May 2026",
       "description": "An AI training program for women from Founderz and Microsoft. My certificate covers the Prompt Engineering module.",
       "logo": "/Image/Logos/microsoft.webp",
-      "imgSize": [1287, 911]
+      "imgSize": [
+        1287,
+        911
+      ]
     },
     {
       "slug": "udemy-html-css",
@@ -41,7 +47,10 @@
       "imgAlt": "Udemy certificate: Build Responsive Real-World Websites with HTML and CSS",
       "event": "Udemy, 16 July 2025",
       "description": "“Build Responsive Real-World Websites with HTML and CSS” by Jonas Schmedtmann: 37.5 hours on building responsive websites.",
-      "tags": ["html", "css"],
+      "tags": [
+        "html",
+        "css"
+      ],
       "button": [
         {
           "name": "verify",
@@ -49,7 +58,50 @@
         }
       ],
       "logo": "/Image/Logos/udemy.webp",
-      "imgSize": [1300, 967]
+      "imgSize": [
+        1300,
+        967
+      ]
+    },
+    {
+      "slug": "2hero-workplace",
+      "title": "Safe & Healthy Workplace Hackathon",
+      "short": "Hackathon by 2Hero, at Afa Försäkring · June 2026",
+      "imgSrc": "/Image/ImgCertificates/2hero-workplace.webp",
+      "imgAlt": "2Hero certificate: Safe & Healthy Workplace Hackathon",
+      "event": "2Hero, 3 June 2026",
+      "description": "A hackathon about safe and healthy work, by 2Hero with SÄKU and Afa Försäkring in Stockholm.",
+      "button": [
+        {
+          "name": "verify",
+          "link": "https://cillers.credentials.erigo.se/view/694147615419394"
+        }
+      ],
+      "logo": "/Image/Organizers/2hero.webp",
+      "imgSize": [
+        1076,
+        1521
+      ]
+    },
+    {
+      "slug": "2hero-vidda",
+      "title": "Learning Program Generation Hackathon",
+      "short": "Hackathon by 2Hero for Vidda Solutions · May 2026",
+      "imgSrc": "/Image/ImgCertificates/2hero-vidda.webp",
+      "imgAlt": "2Hero certificate: Vidda Solutions Learning Program Generation Hackathon",
+      "event": "2Hero, 21 May 2026",
+      "description": "A hackathon by 2Hero for Vidda Solutions, at Afa Försäkring in Stockholm. Our team built NextCard here.",
+      "button": [
+        {
+          "name": "verify",
+          "link": "https://cillers.credentials.erigo.se/view/693481493583450"
+        }
+      ],
+      "logo": "/Image/Organizers/2hero.webp",
+      "imgSize": [
+        1076,
+        1521
+      ]
     }
   ]
 }

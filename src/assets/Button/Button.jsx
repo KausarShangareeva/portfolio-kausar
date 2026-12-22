@@ -5,8 +5,8 @@ const BlackButtonStyle = styled.a`
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  background-color: #000;
-  color: #fff;
+  background-color: var(--button);
+  color: var(--button-text);
   font-size: 16px;
   font-weight: 500;
   max-width: 300px;
@@ -17,7 +17,7 @@ const BlackButtonStyle = styled.a`
   transition: all 0.3s ease;
 
   &:hover {
-    background-color: #333;
+    background-color: var(--button-hover);
   }
 `;
 
@@ -28,7 +28,7 @@ export function BlackButton({ type, href }) {
 
   return (
     <BlackButtonStyle href={href} target="_blank" rel="noopener noreferrer">
-      {Icon && <Icon width={20} height={20} style={{ color: "#fff" }} />}
+      {Icon && <Icon width={20} height={20} style={{ color: "inherit" }} />}
       {data.name}
     </BlackButtonStyle>
   );
@@ -43,8 +43,8 @@ const WhiteButtonStyle = styled.a`
   padding: 0 16px;
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: #fff;
-  color: #000;
+  background: var(--surface);
+  color: var(--text);
   font-size: 15px;
   font-weight: 500;
   white-space: nowrap;
@@ -52,7 +52,7 @@ const WhiteButtonStyle = styled.a`
   transition: border-color 0.2s ease;
 
   &:hover {
-    border-color: #999;
+    border-color: var(--hover-line);
   }
 `;
 

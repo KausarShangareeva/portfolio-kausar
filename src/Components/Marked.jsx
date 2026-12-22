@@ -16,7 +16,7 @@ const Label = styled.span`
   padding: 2px 10px 3px;
   border-radius: 9px;
   background: ${(props) => props.$color};
-  color: var(--text);
+  color: #111;
   font-size: 0.92em;
   font-weight: 500;
   white-space: nowrap;
@@ -29,7 +29,7 @@ const Label = styled.span`
 
 const Marker = styled.mark`
   padding: 2px 3px;
-  background: #f9dbe0;
+  background: var(--marker);
   color: inherit;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;

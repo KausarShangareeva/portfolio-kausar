@@ -49,7 +49,7 @@ const Desk = styled.div`
   padding: 18px;
   border-radius: 24px;
   border: 1px solid var(--line);
-  background: #eeeeee;
+  background: var(--soft);
 
   @media (max-width: 1180px) {
     grid-template-columns: 1fr;
@@ -98,12 +98,12 @@ const Note = styled.div`
 
   /* the colours of my outfit: pink scarf, blue hoodie */
   li::marker {
-    color: #d38a99;
+    color: var(--pink);
     font-size: 1.25em;
   }
 
   li:nth-child(even)::marker {
-    color: #79b3d9;
+    color: var(--blue);
   }
 `;
 

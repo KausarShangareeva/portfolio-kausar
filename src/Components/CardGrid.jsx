@@ -60,7 +60,7 @@ const Badge = styled.span`
   padding: 5px 11px;
   border: 1px solid var(--line);
   border-radius: 9px;
-  background: #fff;
+  background: var(--surface);
   font-size: 13px;
   font-weight: 500;
 `;

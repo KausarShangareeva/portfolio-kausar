@@ -11,7 +11,7 @@ const Wall = styled.div`
   padding: 0 34px 40px;
   border: 1px solid var(--line);
   border-radius: 24px;
-  background: linear-gradient(#fff, #ececec 78%);
+  background: linear-gradient(var(--surface), var(--soft) 78%);
 
   @media (max-width: 1150px) {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
@@ -33,7 +33,7 @@ const Hang = styled.div`
   }
 
   &::before {
-    border: solid #b9b9b9;
+    border: solid color-mix(in srgb, var(--muted) 55%, transparent);
     border-width: 0 1.5px;
   }
 
@@ -97,7 +97,7 @@ const Label = styled.a`
   padding: 14px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: #fff;
+  background: var(--surface);
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
 
   img {
