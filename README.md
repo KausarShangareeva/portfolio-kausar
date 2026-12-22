@@ -1,6 +1,6 @@
 # 🏡 Kausar Portfolio
 
-**Kausar Portfolio** is a modern, interactive portfolio website built during Technigo’s JavaScript Bootcamp (August 2025). The project showcases my skills, projects, blog articles, and tech stack, demonstrating responsive design, dynamic content, and interactive UI components.
+**Kausar Portfolio** is a modern, interactive portfolio website built during Technigo’s JavaScript Bootcamp (August 2025). The project showcases my skills, projects, hackathons, and tech stack, demonstrating responsive design, dynamic content, and interactive UI components.
 
 The live project is available on [Netlify](https://kausarshangareeva-portfolio.netlify.app/).
 
@@ -18,14 +18,12 @@ Check it out here: [Kausar Portfolio on Netlify](https://kausarshangareeva-portf
 
 ## 🚀 Features
 
-- 👋 **Hero Section:** Intro with images and description
-- 🛠️ **Tech Section:** List of technologies and skills with interactive tags
-- 🏗️ **Featured Projects Section:** Project cards with images, tags, descriptions, and action buttons
-- 💻 **Skills Section:** Skills and tools displayed in responsive columns
-- 📚 **Blog Section:** Articles with images, titles, dates, and buttons for reading
-- 📱 Fully **responsive layout** — adapts for desktop, tablet, and mobile
-- 🎨 **Interactive UI components:** Buttons, tags, cards, burger menu
-- 🌟 **Data-driven content** from JSON files for projects, skills, articles, and tech
+- 🧭 **Left menu:** Projects, Hackathons, Certificates, About Me and Volunteering; it becomes a top row on tablets and phones
+- 🗂️ **Card grid:** every project, hackathon and event is a card with its own page
+- 👋 **About Me:** photos, notes with coloured highlights, and skills
+- 📬 **Contacts always visible:** email, WhatsApp, GitHub, Behance, StackOverflow and LinkedIn
+- 📱 **Responsive layout** for desktop, tablet and mobile
+- 🌟 **Data-driven content:** all text and links come from JSON files
 
 ---
 
@@ -34,7 +32,7 @@ Check it out here: [Kausar Portfolio on Netlify](https://kausarshangareeva-portf
 - **React.js** for building modular and reusable components
 - **Styled-Components** for styling and media queries
 - **JavaScript (ES6+)** for logic, mapping, filtering, and dynamic rendering
-- **JSON** files to manage structured data: aboutMe, projectsData, articlesData, skillsData, techData
+- **JSON** files to manage structured data: aboutMe, projectsData, hackathonsData, certificatesData, eventsData, goalsData, skillsData
 - **Vite** for fast development and bundling
 - **SVG Icons & Lucide** for interactive icons and buttons
 
@@ -42,14 +40,9 @@ Check it out here: [Kausar Portfolio on Netlify](https://kausarshangareeva-portf
 
 ## 🧠 How It Works
 
-1. **Hero Section**: Displays greeting text with animated images.
-2. **Tech Section**: Shows my tech stack with dynamic tags.
-3. **Featured Projects Section**: Projects rendered dynamically with images, descriptions, and action buttons. Layout adapts for even/odd projects.
-4. **Skills Section**: Highlights my skills with interactive tags in columns.
-5. **Blog Section**: Articles displayed from JSON data, including image, title, description, and publication date.
-6. **Footer Section**: Contains contact info, social icons, and avatar.
-7. **Responsive Design**: Uses styled-components media queries to adjust layout, images, and typography for different screen sizes.
-8. **Dynamic Content**: All sections fetch data from JSON files, making it easy to update or expand.
+- To add a project, hackathon or event, add an object to its file in `src/data/` and put the image in `public/Image/`. The card and its page appear automatically.
+- **My Goals** appears in the menu when `goalsData.json` has at least one goal: `{ "title": "...", "text": "..." }`.
+- Pages use simple hash links, for example `#/projects/nexus`, so no router library is needed.
 
 ---
 
@@ -57,96 +50,15 @@ Check it out here: [Kausar Portfolio on Netlify](https://kausarshangareeva-portf
 
 ```
 src/
-│
-├── 📂 data/
-│   ├── aboutMe.json
-│   ├── projectsData.json
-│   ├── articlesData.json
-│   └── skillsData.json
-│   └── techData.json
-│
-├── 📂 Assets/
-│   ├── Button/
-│   │   ├── ButtonIcons/
-│   │   ├── Button.jsx
-│   │   └── ButtonData.js
-│   │
-│   ├── Tag/
-│   │   ├── TagIcins/
-│   │   ├── TagComponents.jsx
-│   │   └── TagData.js
-│   │
-│   ├── Typography
-│   │
-│   ├── Image/
-│   │   ├── ImagBlog/
-│   │   ├── ImagHero/
-│   │   └── ImagProject/
-│   │
-│   └── Icon/
-│       ├── Icons/
-│       └── IconData.js
-|
-|
-├── 📂 Styles/
-│   │
-│   └── HeroSection/
-│      ├── GlobalStyles.js
-│      └── responsive.js
-│
-├── 📂 Sections/
-│   │
-│   ├── HeroSection/
-│   │   ├── HeroSection.jsx
-│   │   ├── HeroSection.styles.js
-│   │   └── components/
-│   │       ├── HeroImages.jsx
-│   │       └── HeroDescription.jsx
-│   │
-│   ├── TechSection/
-│   │   ├── TechSection.jsx
-│   │   └── components/
-│   │       ├── TechColumn.jsx
-│   │       ├── TechTagList.jsx
-│   │       └── TechTagItem.jsx
-│   │
-│   ├── FeaturedProjectsSection/
-│   │   ├── FeaturedProjectsSection.jsx
-│   │   └── components/
-│   │       ├── ProjectCard.jsx
-│   │       ├── ProjectImage.jsx
-│   │       ├── ProjectTags.jsx
-│   │       ├── ProjectTitle.jsx
-│   │       ├── ProjectDescription.jsx
-│   │       └── ProjectButtons.jsx
-│   │
-│   ├── SkillsSection/
-│   │   ├── SkillsSection.jsx
-│   │   └── components/
-│   │       ├── SkillsColumn.jsx
-│   │       ├── SkillsTagList.jsx
-│   │       └── SkillsTagItem.jsx
-│   │
-│   ├── BlogSection/
-│   │   ├── BlogSection.jsx
-│   │   └── components/
-│   │       ├── BlogCard.jsx
-│   │       ├── BlogImage.jsx
-│   │       ├── BlogDate.jsx
-│   │       ├── BlogTitle.jsx
-│   │       ├── BlogDescription.jsx
-│   │       └── BlogButton.jsx
-│   │
-│   └── FooterSection/
-│       ├── FooterSection.jsx
-│       └── components/
-│           ├── Avatar.jsx
-│           ├── FooterContacts.jsx
-│           └── FooterIcons.jsx
-│
-|── App.jsx
+├── data/          JSON content
+├── Layout/        Header, Sidebar, Contacts, menu
+├── Pages/         CollectionPage, DetailPage, AboutPage, GoalsPage
+├── Components/    CardGrid, PageIntro, TagList
+├── assets/        Button, Tag and Icon components with their SVGs
+├── styles/        GlobalStyles
+├── useRoute.js
+├── App.jsx
 └── main.jsx
-
 ```
 
 ---

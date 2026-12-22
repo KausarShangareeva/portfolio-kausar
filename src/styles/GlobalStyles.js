@@ -1,10 +1,15 @@
 import { createGlobalStyle } from "styled-components";
 
 export const GlobalStyles = createGlobalStyle`
+  :root {
+    --bg: #f7f7f7;
+    --surface: #ffffff;
+    --line: #dcdcdc;
+    --text: #111111;
+    --muted: #5f5f5f;
+    --header: 64px;
+  }
 
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-
-  
   *, *::after, *::before {
     margin: 0;
     padding: 0;
@@ -12,11 +17,11 @@ export const GlobalStyles = createGlobalStyle`
   }
 
   html, body {
-    font-family: "Montserrat", sans-serif;
-    background-color: FFFFFF;
-    color: #323232ff;
-    font-size: 16px; 
-
+    font-family: "Montserrat Variable", "Montserrat", sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.5;
   }
 
   a {
@@ -24,4 +29,17 @@ export const GlobalStyles = createGlobalStyle`
     color: inherit;
   }
 
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  :focus-visible {
+    outline: 3px solid #0a7cff;
+    outline-offset: 3px;
+  }
+
+  main:focus {
+    outline: none;
+  }
 `;

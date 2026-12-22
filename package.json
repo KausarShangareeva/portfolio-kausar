@@ -10,6 +10,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource-variable/montserrat": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@fontsource/young-serif": "^5.3.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "sass": "^1.94.2",

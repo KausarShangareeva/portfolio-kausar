@@ -1,29 +1,100 @@
 {
   "name": "Kausar",
   "fullname": "Kausar Shangareeva",
-  "proffession": "JavaScript Frontent Developer with a Background in Freelance Web Design",
-  "desc": "I create digital experiences that are both visually appealing and highly functional. I’ve spent six years working as a freelance web designer across different countries, building projects from scratch and developing my skills independently. To bring my designs to life in code, I expanded into development and am now training as a full-stack developer at Technigo, focusing on JavaScript, React, and Node.js. I also continue learning through Udemy, with certificates available on my LinkedIn. I code with a strong focus on user-friendly interfaces and thoughtful UX, enjoy collaborative work, and look for opportunities to combine my design background with real-world development projects.",
-  "number": "+46 72 022 46 62",
-  "mail": "kausyarsh@mail.com",
+  "proffession": "JavaScript Frontend Developer with a Background in Freelance Web Design",
+  "contacts": {
+    "mail": "kausyarsh@gmail.com",
+    "whatsapp": "+46 72 022 46 62",
+    "whatsappLink": "https://wa.me/46720224662"
+  },
+  "avatar": {
+    "src": "/Image/ImgHero/Avatar.webp",
+    "alt": "Kausar smiling, with a laptop"
+  },
   "img": [
     {
       "id": "Left",
-      "src": "/Image/ImgHero/HeroImage1.png",
-      "alt": "It's Kausar's image left"
+      "src": "/Image/ImgHero/AboutStage.webp",
+      "alt": "Kausar speaking into a microphone on stage, in front of a Lovable banner"
     },
     {
       "id": "Middle",
-      "src": "/Image/ImgHero/HeroImage2.png",
-      "alt": "It's Kausar's image in the middle"
+      "src": "/Image/ImgHero/AboutWin.webp",
+      "alt": "Kausar and a teammate holding their first place plaques"
     },
     {
       "id": "Right",
-      "src": "/Image/ImgHero/HeroImage3.png",
-      "alt": "It's Kausar's image right"
+      "src": "/Image/ImgHero/AboutTalk.webp",
+      "alt": "Kausar presenting her app Nexus to an audience"
     }
   ],
-  "imgFooter": {
-    "src": "/Image/ImgHero/FooterLogo.png",
-    "alt": "It's Kausar's logo"
-  }
+  "notes": [
+    {
+      "title": "Who I am",
+      "points": [
+        "I create digital experiences that are both visually appealing and highly functional.",
+        "I spent six years as a freelance [purple:#WebDesigner] in different countries, building projects from scratch in [pink:#Figma].",
+        "==I combine a designer’s eye with real code.=="
+      ]
+    },
+    {
+      "title": "From design to code",
+      "points": [
+        "In April 2026 I completed [green:#Technigo|#/certificates/technigo], a 32-week JavaScript bootcamp with a 6-week internship.",
+        "I work with [orange:#JavaScript], [blue:#TypeScript], [blue:#React] and [green:#NodeJS].",
+        "I keep learning through online courses in web development and [purple:#AI|#/certificates/ai-skills-4-women]."
+      ]
+    },
+    {
+      "title": "Hackathons and events",
+      "points": [
+        "1st place with the horror game [purple:#KymlingeStation|#/hackathons/kymlinge-station], my first win after 15 hackathons.",
+        "1st place, Best Overall Impact, with [pink:#Memora|#/hackathons/memora], an app idea for people with Alzheimer’s and their families.",
+        "I volunteer at tech events, like [orange:#ExpertsLiveSweden|#/events/experts-live-sweden] and [green:#n8n|#/events/n8n-hackathon]."
+      ]
+    },
+    {
+      "title": "How I work",
+      "points": [
+        "I focus on [blue:#UserFriendly] interfaces and thoughtful [pink:#UX].",
+        "==I enjoy teamwork, and I look for projects where design and code meet.=="
+      ]
+    }
+  ],
+  "facts": [
+    [
+      "Name",
+      "Kausar Shangareeva"
+    ],
+    [
+      "Role",
+      "Frontend developer and web designer"
+    ],
+    [
+      "Lives in",
+      "Stockholm, Sweden"
+    ],
+    [
+      "Design",
+      "6 years, freelance"
+    ]
+  ],
+  "education": [
+    {
+      "year": "2026",
+      "title": "LIA internship",
+      "text": "Six weeks of work practice at a company, as part of the Technigo bootcamp."
+    },
+    {
+      "year": "2025 – 2026",
+      "title": "Technigo, JavaScript Development",
+      "text": "A 32-week bootcamp with 11 finished web projects: React, Node.js, JavaScript, TypeScript, CSS and HTML.",
+      "link": "#/certificates/technigo"
+    },
+    {
+      "year": "2016",
+      "title": "School",
+      "text": "Finished secondary school."
+    }
+  ]
 }
